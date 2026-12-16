@@ -2,7 +2,7 @@
   "name": "Windows XP Professional",
   "service": "windows",
   "containerEnv": {
-    "VERSION": "https://archive.org/download/xpx64_slip/xpx64slip_v3.iso"
+    "VERSION": "xp"
   },
   "forwardPorts": [8006],
   "portsAttributes": {
